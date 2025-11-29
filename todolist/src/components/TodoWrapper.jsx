@@ -27,9 +27,9 @@ export const TodoWrapper = () => {
 
   return (
     <div className="TodoWrapper">
-      <h1>Lista de cosas por hacer</h1>
+      <h1>Lista de Tareas</h1>
       <div className="sort-section">
-        <label htmlFor="sort"> Ordenar por:</label>
+        <label htmlFor="sort"> Ordena por:</label>
         <select 
           id="sort" 
           className="sort-select" 
